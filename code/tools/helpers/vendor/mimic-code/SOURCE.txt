@@ -1,0 +1,3 @@
+Files from MIT-LCP/mimic-code (https://github.com/MIT-LCP/mimic-code), MIT License (see LICENSE), copied without change:
+- mimic-iv/buildmimic/postgres, mimic-iv-ed/buildmimic/postgres and mimic-iv-note/buildmimic/postgres: create.sql and validate.sql (identical at commits 303d26c and 332f0aa), which give convert_mimic_parquet.py the column names, types and expected row counts;
+- mimic-iv/concepts_duckdb at commit 332f0aa, with duckdb.sql (the order in which the concepts are built) from commit 303d26c, which build_mimic_derived.py runs to build the derived tables.

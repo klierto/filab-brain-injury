@@ -1,0 +1,1 @@
+Files from MIT-LCP/eicu-code (https://github.com/MIT-LCP/eicu-code), MIT License (see LICENSE), commit 34cece8, copied without change: build-db/duckdb/duckdb_create_tables.sql (column names and types) and build-db/duckdb/duckdb_checks.sql (expected row counts), which convert_mimic_parquet.py --dataset eicu reads.

@@ -1,0 +1,2 @@
+# data conversion scripts only (code/tools/helpers/convert_*.py, build_mimic_derived.py), in addition to requirements.txt
+indexed_gzip==1.10.3

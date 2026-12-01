@@ -1,0 +1,10 @@
+# Python 3.13.9
+numpy==2.3.4
+pandas==2.3.3
+scipy==1.16.2
+statsmodels==0.14.6
+scikit-learn==1.7.2
+duckdb==1.5.4
+joblib==1.5.2
+# pyarrow: Parquet input and output of pandas
+pyarrow==24.0.0
